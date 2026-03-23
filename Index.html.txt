@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bin Blasters | Fraser, MI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #1b5e20;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 30px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      background: #2e7d32;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1581578731548-c64695cc6952') center/cover;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+    }
+
+    .btn {
+      background: #43a047;
+      color: white;
+      padding: 14px 25px;
+      text-decoration: none;
+      border-radius: 6px;
+      display: inline-block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    .section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      width: 280px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .before-after {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .before-after img {
+      width: 300px;
+      border-radius: 10px;
+    }
+
+    form {
+      max-width: 400px;
+      margin: auto;
+      text-align: left;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #2e7d32;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    footer {
+      background: #1b5e20;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    a.contact-link {
+      color: #2e7d32;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>BIN BLASTERS</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Services</a>
+  <a href="#">Results</a>
+  <a href="#">Book</a>
+</nav>
+
+<div class="hero">
+  <h1>Trash Can Cleaning in Fraser, Michigan</h1>
+  <p>Fast • Affordable • Professional</p>
+  <a class="btn" href="tel:5867858546">Call Now</a>
+</div>
+
+<div class="section">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Deep Cleaning</h3>
+      <p>High-pressure cleaning to remove dirt, bacteria, and grime.</p>
+    </div>
+    <div class="card">
+      <h3>Deodorizing</h3>
+      <p>We eliminate odors and leave bins smelling fresh.</p>
+    </div>
+    <div class="card">
+      <h3>Routine Service</h3>
+      <p>Monthly plans to keep your bins clean year-round.</p>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>Before & After</h2>
+  <div class="before-after">
+    <img src="https://images.unsplash.com/photo-1604186838309-c6715f0d3b8c" alt="Before">
+    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952" alt="After">
+  </div>
+</div>
+
+<div class="section">
+  <h2>Book a Cleaning</h2>
+  <form action="mailto:Carter.r1chard@icloud.com" method="POST" enctype="text/plain">
+    <input type="text" name="Name" placeholder="Your Name" required>
+    <input type="text" name="Address" placeholder="Your Address" required>
+    <input type="text" name="Bins" placeholder="Number of Bins" required>
+    <textarea name="Details" placeholder="Any details (smell, condition, etc.)"></textarea>
+    <button type="submit">Submit Booking</button>
+  </form>
+</div>
+
+<div class="section">
+  <h2>Contact</h2>
+  <p>📍 Fraser, Michigan 48035</p>
+  <p>📞 <a class="contact-link" href="tel:5867858546">586-785-8546</a></p>
+  <p>📧 <a class="contact-link" href="mailto:Carter.r1chard@icloud.com">Carter.r1chard@icloud.com</a></p>
+</div>
+
+<footer>
+  © 2026 Bin Blasters | Fraser, MI
+</footer>
+
+</body>
+</html>
